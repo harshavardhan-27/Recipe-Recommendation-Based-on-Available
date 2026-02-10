@@ -1,0 +1,4 @@
+- [x] Add mobile_scan image directly to the MobileApp page JSX
+- [x] Test the mobile app page to ensure the image displays correctly
+- [x] Add QR scanner functionality using qr-scanner library
+- [x] Test the scanner on the mobile app page
